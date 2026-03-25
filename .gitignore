@@ -1,0 +1,51 @@
+__pycache__/
+How-To-Ask-Questions-The-Smart-Way/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# FAISS 索引文件
+faiss_index/*.faiss
+faiss_index/*.pkl
+
+# 环境变量
+.env
+*.local
+
+# 日志
+*.log
+uvicorn.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+
+# 数据文件（如果太大）
+*.db
+*.sqlite
+*.pkl
+*.h5
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 模型文件（如果太大）
+*.bin
+*.pt
+*.pth
