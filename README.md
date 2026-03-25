@@ -29,7 +29,7 @@
 ## 安装步骤
 
 1. 克隆仓库
-git clone https://github.com/yourusername/rag-langchain.git
+git clone https://github.com/Dyy-abc/RAG-.git
 cd rag-langchain
 
 # 创建环境
